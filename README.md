@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @11x1. I'm 20 years old and from Estonia.
+- 👋 Hi, I’m @11x1. I'm 22 years old and from Estonia.
   
 - 👀 I’m interested in programming.
 
